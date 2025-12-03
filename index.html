@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brutalist Resume</title>
+    <style>
+        /* 1. THE BRUTALIST STYLE SYSTEM */
+        :root {
+            --bg-color: #f4f4f4; /* Raw concrete color */
+            --text-color: #000000;
+            --border-thick: 3px solid #000000;
+            --border-thin: 1px solid #000000;
+            --font-main: 'Courier New', Courier, monospace; /* System font */
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: var(--font-main);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.4;
+        }
+
+        /* 2. LAYOUT CONTAINER */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            border: var(--border-thick);
+            background: #ffffff;
+            box-shadow: 10px 10px 0px #000000; /* Hard shadow, no blur */
+        }
+
+        /* 3. HEADER DESIGN */
+        header {
+            border-bottom: var(--border-thick);
+            padding: 40px 20px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 3.5rem; /* Huge text */
+            margin: 0;
+            letter-spacing: -2px;
+            font-weight: 900;
+        }
+
+        .role {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 5px 10px;
+        }
+
+        /* 4. SECTIONS */
+        .grid-section {
+            display: grid;
+            grid-template-columns: 30% 70%; /* Split layout */
+            border-bottom: var(--border-thin);
+        }
+
+        .label {
+            padding: 20px;
+            border-right: var(--border-thin);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        /* Mobile adjustment */
+        @media (max-width: 600px) {
+            .grid-section { grid-template-columns: 1fr; }
+            .label { border-right: none; border-bottom: var(--border-thin); background: #eee; }
+            h1 { font-size: 2.5rem; }
+        }
+
+        /* 5. ELEMENTS */
+        ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+        
+        li {
+            margin-bottom: 5px;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+            border-bottom: 2px solid black;
+            font-weight: bold;
+        }
+
+        a:hover {
+            background-color: black;
+            color: white;
+        }
+
+        /* Decorative "Raw" elements */
+        .timestamp {
+            font-size: 0.7rem;
+            border: 1px solid black;
+            padding: 2px 5px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>YOUR NAME</h1>
+            <div class="role">CREATIVE DEVELOPER</div>
+        </header>
+
+        <div class="grid-section">
+            <div class="label">01. Coordinates</div>
+            <div class="content">
+                <p>📍 Location: Your City, Country</p>
+                <p>✉️ Email: <a href="#">you @example.com</a></p>
+                <p>🔗 GitHub: <a href="#">github.com/yourname</a></p>
+            </div>
+        </div>
+
+        <div class="grid-section">
+            <div class="label">02. Statement</div>
+            <div class="content">
+                <p>I build digital products with a focus on raw functionality and clean code. I prefer efficiency over decoration.</p>
+            </div>
+        </div>
+
+        <div class="grid-section">
+            <div class="label">03. History</div>
+            <div class="content">
+                <div class="timestamp">2023 - PRESENT</div>
+                <h3>Senior Developer @ Tech Company</h3>
+                <ul>
+                    <li>Led the frontend architecture overhaul.</li>
+                    <li>Reduced load times by 40%.</li>
+                </ul>
+                <br>
+                <div class="timestamp">2021 - 2023</div>
+                <h3>Junior Designer @ Design Studio</h3>
+                <ul>
+                    <li>Created brutalist web layouts for fashion clients.</li>
+                    <li>Managed design systems.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-section" style="border-bottom: none;">
+            <div class="label">04. Arsenal</div>
+            <div class="content">
+                HTML5 / CSS3 / JavaScript / React / Brutalism / UI Design
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
